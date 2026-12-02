@@ -227,6 +227,11 @@
 
 ---
 
+## Support & Contact
+
+- **Discord:** `nasiva`
+- **Source & Issues:** [GitHub Repository](https://github.com/NasivaTR/PlayerFrisk)
+
 ## License & Disclaimer
 
 - Licensed under the **[MIT License](./LICENSE)**. Provided **"as is"**, without warranty or liability of any kind.
