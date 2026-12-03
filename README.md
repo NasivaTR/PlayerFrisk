@@ -12,7 +12,7 @@
 
 ## Download
 
-- Click **[Releases](https://github.com/NasivaTR/PlayerFrisk/releases/latest)** on GitHub (or open the **[release/](./release)** folder) to download **`PlayerFrisk-v1.0.0.zip`** (includes `PlayerFrisk.dll`, `Libraries/0Harmony.dll`, `Libraries/0Harmony.LICENSE.txt`, and `LICENSE`).
+- Click **[Releases](https://github.com/NasivaTR/PlayerFrisk/releases/latest)** on GitHub to download **`PlayerFrisk-v1.0.0.zip`** (includes `PlayerFrisk.dll`, `Libraries/0Harmony.dll`, `Libraries/0Harmony.LICENSE.txt`, and `LICENSE`).
 
 ---
 
@@ -30,7 +30,7 @@
 
 ## Installation
 
-1. Download **`PlayerFrisk-v1.0.0.zip`** from the **[Releases](https://github.com/NasivaTR/PlayerFrisk/releases/latest)** page (or [`release/`](./release)).
+1. Download **`PlayerFrisk-v1.0.0.zip`** from the **[Releases](https://github.com/NasivaTR/PlayerFrisk/releases/latest)** page.
 2. Copy **`PlayerFrisk.dll`** into:
    ```text
    U3DS/Servers/<YourServer>/Rocket/Plugins/PlayerFrisk.dll
