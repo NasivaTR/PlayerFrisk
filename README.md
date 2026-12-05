@@ -1,25 +1,25 @@
-# 🔍 PlayerFrisk
+# PlayerFrisk
 
 **Search another player's inventory live: roleplay frisking, consent searches and silent admin checks.**
 
 ![RocketMod](https://img.shields.io/badge/RocketMod-LDM-2563eb?style=for-the-badge) [![Release](https://img.shields.io/github/v/release/NasivaTR/PlayerFrisk?style=for-the-badge&color=16a34a)](https://github.com/NasivaTR/PlayerFrisk/releases/latest) [![License](https://img.shields.io/badge/License-MIT-64748b?style=for-the-badge)](https://github.com/NasivaTR/PlayerFrisk/blob/main/LICENSE)
 
-[**⬇️ Download**](https://github.com/NasivaTR/PlayerFrisk/releases/latest) · [OpenMod version](https://github.com/NasivaTR/PlayerFrisk.OpenMod)
+[**Download**](https://github.com/NasivaTR/PlayerFrisk/releases/latest) · [OpenMod version](https://github.com/NasivaTR/PlayerFrisk.OpenMod)
 
-## ✨ Features
+## Features
 
 - `/frisk` cuffed or surrendered players, or crouch + surrender while looking at them.
 - Consent requests with `/frisk <player>`, and silent `/friskadmin` for staff.
 - Item blacklist / whitelist, take and put rules, anti-dupe checks.
 - Police and staff alerts, console logs and optional Discord logging.
 
-## ⚡ Setup
+## Setup
 
 1. Download the zip from [Releases](https://github.com/NasivaTR/PlayerFrisk/releases/latest).
 2. Copy `PlayerFrisk.dll` to `U3DS/Servers/<Server>/Rocket/Plugins/`. Copy `Libraries/0Harmony.dll` (MIT) into `Rocket/Libraries/`.
 3. Restart the server, edit the files in `Plugins/PlayerFrisk/`, then run `/rocket reload PlayerFrisk`.
 
-## 🎮 Commands
+## Commands
 
 | Command | Permission | What it does |
 | --- | --- | --- |
@@ -45,7 +45,7 @@ Permission example:
 <Permission Cooldown="0">playerfrisk.admin</Permission>
 ```
 
-## ⚙️ Configuration
+## Configuration
 
 `PlayerFrisk.configuration.xml`
 
@@ -129,7 +129,7 @@ Permission example:
 </PlayerFriskConfiguration>
 ```
 
-## 💬 Translations
+## Translations
 
 `PlayerFrisk.en.translation.xml`
 
@@ -169,11 +169,11 @@ Permission example:
 </Translations>
 ```
 
-## 📌 Good to Know
+## Good to Know
 
 - Full admins count as police, so their own searches do not alert police.
 
-## 🤝 Support & Contact
+## Support & Contact
 
 Discord: `nasiva` · [Report an issue](https://github.com/NasivaTR/PlayerFrisk/issues)
 
