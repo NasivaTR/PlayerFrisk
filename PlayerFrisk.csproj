@@ -5,7 +5,7 @@
     <LangVersion>latest</LangVersion>
     <AssemblyName>PlayerFrisk</AssemblyName>
     <RootNamespace>PlayerFrisk</RootNamespace>
-    <Version>1.0.1</Version>
+    <Version>1.0.2</Version>
     <Authors>Nasiva</Authors>
     <Description>Lightweight RocketMod plugin for Unturned that lets authorized players and admins inspect and manage another player's inventory safely in real time.</Description>
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
